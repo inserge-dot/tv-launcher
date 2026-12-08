@@ -1,8 +1,13 @@
 {
-  "revision": 6,
+  "revision": 7,
   "storage": {
     "parser_use": true,
     "parser_torrent_type": "jackett",
+    "jackett_url": "87.120.84.218:9117",
+    "jackett_key": "333",
+    "jackett_urltwo": "bylampa_jacred",
+    "jackett_interview": "all",
+    "parse_lang": "lg",
     "torrserver_url": "127.0.0.1:8090",
     "torrserver_use_link": "one",
     "internal_torrclient": true,
